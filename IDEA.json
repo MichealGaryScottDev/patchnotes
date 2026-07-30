@@ -1,0 +1,31 @@
+{
+  "slug": "patchnotes",
+  "title": "PatchNotes",
+  "tagline": "Auto-generated changelogs from your commits",
+  "description": "PatchNotes is a serverless tool that automatically generates release notes for open-source projects from GitHub commits and pull requests. It uses Workers AI to summarize changes into readable, concise notes and publishes them as a simple webpage. Developers and maintainers can set up a webhook to get instant, shareable changelogs without manual effort.",
+  "niche": "Open-source maintainers and developers who want automated, shareable release notes without manual writing.",
+  "pages": [
+    "/",
+    "/preview"
+  ],
+  "visualCraft": "workbench",
+  "visualDirection": "Workbench — dark, utilitarian layout with a fixed sidebar for project selection; signature beat: a live-updating preview pane showing notes as they're generated from a simulated webhook log.",
+  "colorPalette": {
+    "bg": "#1e1e2e",
+    "fg": "#cdd6f4",
+    "accent": "#89b4fa",
+    "muted": "#6c7086"
+  },
+  "fontPairing": {
+    "display": "IBM Plex Sans",
+    "body": "IBM Plex Sans"
+  },
+  "features": [
+    "One-click generation: paste a GitHub commit/P.R. link or simulate a webhook trigger to create notes.",
+    "AI-summarized changelog: Workers AI condenses commit messages and P.R. titles into reader-friendly release notes.",
+    "Live preview & copy: see notes rendered in real-time and copy Markdown or HTML with one click.",
+    "Shareable link: get a unique URL for each release note page to share with your community."
+  ],
+  "scopeNotes": "No real-time GitHub webhook setup (simulate via manual input). No authentication or dashboard for managing multiple projects. All data stored in-memory per session only.",
+  "usesAi": true
+}

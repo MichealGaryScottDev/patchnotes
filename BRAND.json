@@ -1,0 +1,42 @@
+{
+  "title": "PatchNotes",
+  "tagline": "Changelogs from commits, instantly.",
+  "description": "PatchNotes is a serverless tool that automatically generates release notes for open-source projects from GitHub commits and pull requests. It uses Workers AI to summarize changes into readable, concise notes and publishes them as a simple webpage. Developers and maintainers can set up a webhook to get instant, shareable changelogs without manual effort.",
+  "voice": "Speaks like a quiet but powerful CLI tool — it just works, no fanfare.",
+  "tone": "utilitarian, sharp, minimal, confident, slightly dry",
+  "sections": [
+    {
+      "name": "Webhook Inbox",
+      "purpose": "Show real-time stream of incoming commits and PRs from GitHub.",
+      "visualBeat": "A scrolling, monospaced log panel in the left sidebar, with each entry fading in as if live-fed."
+    },
+    {
+      "name": "Summary Bench",
+      "purpose": "Display the AI-summarized release notes as they are being generated.",
+      "visualBeat": "A document-like central pane with a blinking cursor effect, text appearing word by word."
+    },
+    {
+      "name": "Fork & Share",
+      "purpose": "Provide a clean preview of the final published changelog page, with copy and share actions.",
+      "visualBeat": "A framed preview of a standalone HTML page, slightly elevated, with a subtle shadow on the workbench surface."
+    },
+    {
+      "name": "Repo Tray",
+      "purpose": "Allow selection of multiple repositories and view their latest patch notes.",
+      "visualBeat": "A horizontal strip at the bottom with small repo cards (avatar + name + status indicator) in a dark pill layout."
+    }
+  ],
+  "heroComposition": "Left sidebar (narrow, dark) with webhook log entries scrolling; center-right main area splits into a top live preview pane (AI stream) and a bottom toolbar with a single call-to-action button; polished mark sits top-left in the sidebar.",
+  "logoMarkDescription": "A geometric, nested 'P' formed by rectangular cutouts: a large outer frame (24,24 to 96,96) with a smaller inner square (28,28 to 68,68) creating the bowl, and a re-entrant top-right square (72,72 to 92,92) forming the counter — all sharp corners, no curves, with three short horizontal lines centered in the bowl representing commit lines.",
+  "visualCraft": "workbench",
+  "palette": {
+    "bg": "#1e1e2e",
+    "fg": "#cdd6f4",
+    "accent": "#89b4fa",
+    "muted": "#6c7086"
+  },
+  "fonts": {
+    "display": "IBM Plex Sans",
+    "body": "IBM Plex Sans"
+  }
+}

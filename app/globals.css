@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 21% 15%;
+    --foreground: 228 40% 88%;
+    --card: 240 21% 17%;
+    --card-foreground: 228 40% 88%;
+    --primary: 214 79% 76%;
+    --primary-foreground: 240 21% 15%;
+    --secondary: 240 21% 20%;
+    --secondary-foreground: 228 40% 88%;
+    --muted: 240 21% 20%;
+    --muted-foreground: 234 11% 52%;
+    --accent: 214 79% 76%;
+    --accent-foreground: 240 21% 15%;
+    --destructive: 0 60% 55%;
+    --destructive-foreground: 228 40% 88%;
+    --border: 240 21% 22%;
+    --input: 240 21% 22%;
+    --ring: 214 79% 76%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "ss02", "ss03", "cv01", "cv02", "cv03";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Background atmosphere */
+  body {
+    background:
+      radial-gradient(ellipse 80% 50% at 30% -15%, hsla(214, 79%, 76%, 0.08), transparent 60%),
+      var(--background);
+  }
+
+  /* Scrollbar styling for workbench */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted-foreground);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
